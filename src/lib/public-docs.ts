@@ -1,7 +1,7 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
 
 export async function publicDocs() {
-  const entries = await getCollection('docs', ({ data }) => !data.draft);
+  const entries = await getCollection('docs', ({ id, data }) => id !== '404' && !data.draft);
   return entries.sort((a, b) => a.id.localeCompare(b.id));
 }
 

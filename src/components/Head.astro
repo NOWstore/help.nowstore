@@ -1,0 +1,17 @@
+---
+const { head, id } = Astro.locals.starlightRoute;
+const is404 = id === '404';
+const tags = is404
+	? head.filter((item) => !(item.tag === 'link' && item.attrs?.rel === 'canonical') && !(item.tag === 'meta' && item.attrs?.property === 'og:url'))
+	: head;
+const hasNoindex = tags.some(
+	(item) => item.tag === 'meta' && item.attrs?.name === 'robots' && String(item.attrs?.content ?? '').includes('noindex')
+);
+const entries = is404 && !hasNoindex
+	? [...tags, { tag: 'meta', attrs: { name: 'robots', content: 'noindex' } }]
+	: tags;
+---
+
+{entries.map(({ tag: Tag, attrs, content }) => (
+	<Tag {...attrs} set:html={content} />
+))}

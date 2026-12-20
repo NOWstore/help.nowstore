@@ -1,3 +1,10 @@
+# The 404 page must not be indexed, including direct visits to /404.
+/404
+  X-Robots-Tag: noindex
+
+/404/
+  X-Robots-Tag: noindex
+
 # Keep official HTML pages as the canonical search URLs for readable Markdown.
 /index.md
   Content-Type: text/markdown; charset=utf-8
