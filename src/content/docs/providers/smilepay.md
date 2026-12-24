@@ -1,6 +1,8 @@
 ---
 title: 串接 SmilePay 速買配
 description: 設定速買配金流、超商取貨及黑貓宅配，辨識付款取號與付款完成的差異。
+sidebar:
+  order: 4
 ---
 
 NOW Store 支援 **SmilePay 速買配** 的金流與物流。申請說明請見[速買配 FAQ](https://www.smilepay.net/em/FAQ-F-apply.asp)。

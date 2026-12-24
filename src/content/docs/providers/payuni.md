@@ -1,6 +1,8 @@
 ---
 title: 串接 PAYUNi 統一金流
 description: 設定 PAYUNi 金流與超商、黑貓物流，依供應商要求完成服務及連線 IP 設定。
+sidebar:
+  order: 3
 ---
 
 NOW Store 支援 **PAYUNi 統一金流** 的金流與物流。申請請見[PAYUNi 官網](https://www.payuni.com.tw/)與[物流服務說明](https://www.payuni.com.tw/shipping)。
@@ -22,15 +24,14 @@ NOW Store 支援 **PAYUNi 統一金流** 的金流與物流。申請請見[PAYUN
 ## 設定物流
 
 1. 在 **PAYUNi** 設定頁的物流區塊，填寫 **Mer ID**、**HashKey** 與 **HashIV**，開啟 **物流 啟用** 並儲存。
-2. 在 **第一層 · Provider Logistics Services** 勾選合約提供的配送服務並儲存：
+2. 在 **第一層 · Provider Logistics Services** 依商品溫層與合約勾選服務（見下表）並儲存。
+3. 返回供應商清單填寫 **出貨寄件人**，再至 **金流、物流與發票** 啟用[配送方式與運費](/settings/shipping/)。
+   - 若要提供貨到付款，請另外啟用[貨到付款適用配送](/settings/payment-methods/#設定貨到付款)。
 
 | 承運商 | 可選溫層／服務 |
 | --- | --- |
 | **7-ELEVEN** | C2C 常溫、C2C 冷凍、B2C 常溫 |
 | **黑貓** | 常溫、冷藏、冷凍 |
-
-3. 返回供應商清單填寫 **出貨寄件人**，再至 **金流、物流與發票** 啟用[配送方式與運費](/settings/shipping/)。
-   - 若要提供貨到付款，請另外啟用[貨到付款適用配送](/settings/payment-methods/#設定貨到付款)。
 
 ## 確認設定結果
 

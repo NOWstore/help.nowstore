@@ -1,6 +1,8 @@
 ---
 title: 串接 ECPay 綠界
 description: 設定綠界金流、超商及宅配物流和電子發票，選擇適用的合約及付款配送方式。
+sidebar:
+  order: 1
 ---
 
 NOW Store 支援 **ECPay 綠界** 的金流、物流與電子發票。申請前請確認[綠界官方說明中心](https://support.ecpay.com.tw/)：物流須依[物流申請說明](https://support.ecpay.com.tw/26036/)與金流一併申請；發票則依[電子發票申請流程](https://www.ecpay.com.tw/Business/invoice_ApplyInfo)開通。
@@ -22,15 +24,14 @@ NOW Store 支援 **ECPay 綠界** 的金流、物流與電子發票。申請前�
 ## 設定物流
 
 1. 在 **ECPay 綠界** 設定頁的物流區塊，於 **CVS account type** 依合約選擇 **CVS B2C**（大宗寄倉）或 **CVS C2C**（店到店）。
-2. 填入對應合約憑證（**不可混用**）：
+2. 依下表填入對應合約憑證（宅配與超商憑證**不可混用**；若同時持有兩種合約，可切換類型分別填寫）。
+3. 開啟 **物流 啟用** → **儲存設定**，再於 **第一層 · Provider Logistics Services** 勾選可用服務並儲存。
+4. 返回供應商清單填寫 **出貨寄件人**，再至 **金流、物流與發票** 啟用[配送方式與運費](/settings/shipping/)。
 
 | 合約類型 | 憑證欄位 |
 | --- | --- |
 | **CVS B2C**（黑貓宅配須用此合約） | **B2C Merchant ID**、**B2C HashKey**、**B2C HashIV** |
 | **CVS C2C** | **C2C Merchant ID**、**C2C HashKey**、**C2C HashIV** |
-
-3. 開啟 **物流 啟用** → **儲存設定**，再於 **第一層 · Provider Logistics Services** 勾選可用服務並儲存。
-4. 返回供應商清單填寫 **出貨寄件人**，再至 **金流、物流與發票** 啟用[配送方式與運費](/settings/shipping/)。
 
 - 支援黑貓宅配、7-ELEVEN、全家與萊爾富。取號與標籤列印見[建立物流單與列印貨運標籤](/orders/logistics-labels/)。
 

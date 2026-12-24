@@ -1,6 +1,8 @@
 ---
 title: 串接 TapPay
 description: 使用 TapPay Partner key、Merchant ID、App ID 與 App key 啟用信用卡付款。
+sidebar:
+  order: 7
 ---
 
 NOW Store 支援 **TapPay** 信用卡付款。請先依 [TapPay Portal 官方教學](https://docs.tappaysdk.com/tutorial/zh/portal.html)申請商家與收單服務，並備妥 **Partner key**、**Merchant ID**、**App ID** 與 **App key**。

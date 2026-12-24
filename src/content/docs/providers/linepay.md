@@ -1,6 +1,8 @@
 ---
 title: 串接 LINE Pay
 description: 使用 LINE Pay 合作商店的 Channel ID 及 Channel SecretKey 開放獨立 LINE Pay 付款。
+sidebar:
+  order: 6
 ---
 
 NOW Store 支援**獨立 LINE Pay** 付款連線。請先[申請 LINE Pay 合作商店](https://pay.line.me/merchant-apply/tw/create-account)，並在合作商店後台的開發者工具取得 **Channel ID** 與 **Channel Secret Key**（詳見 [LINE Pay 官方說明](https://developers-pay.line.me/zh/join-as-merchant)）。

@@ -1,6 +1,8 @@
 ---
 title: 串接 Amego 光貿電子發票
 description: 使用光貿電子發票服務的 Invoice ID 與 App key 設定訂單電子發票。
+sidebar:
+  order: 8
 ---
 
 NOW Store 支援 **Amego 光貿電子發票**（獨立於金流服務，不需綁定特定金流商）。請先依[光貿平台申請說明](https://invoice.amego.tw/info/einvoice)完成開通，並參考[官方 API 說明](https://invoice.amego.tw/api_doc/)取得正式發票憑證。

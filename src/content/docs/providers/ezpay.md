@@ -1,6 +1,8 @@
 ---
 title: 串接 ezPay 電子發票
 description: 使用 ezPay 電子發票商店代號及加密金鑰，設定結帳發票及訂單開立流程。
+sidebar:
+  order: 9
 ---
 
 NOW Store 支援 **ezPay 電子發票**。請先至 [ezPay 電子發票官網](https://inv.ezpay.com.tw/)申請開通，並依[官方常見問題](https://inv.ezpay.com.tw/Invoice_index/qa)完成當期字軌準備。
