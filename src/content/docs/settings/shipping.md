@@ -57,5 +57,7 @@ sidebar:
 
 1. 第三方物流已於[服務串接](/settings/provider-connections/#設定金流或物流連線)開啟連線並勾選服務。
 2. **全店運送** → **配送方式** 已啟用該方式並設好運費。
-3. 配送國家已加入[銷售市場](/settings/sales-markets/)且未關閉此方式。
+3. 配送國家已加入[銷售市場](/settings/sales-markets/)，且在[指定國家的運送設定](#調整指定國家的運送設定)未關閉此方式。
 4. 購物車商品未觸發[商品購買限制](/settings/purchase-restrictions/)。
+
+- 配送方式也會影響可用的付款選項（例如貨到付款），若付款方式沒顯示請一併參考[顧客結帳時找不到付款方式](/settings/payment-methods/#顧客結帳時找不到付款方式)。

@@ -36,4 +36,6 @@ sidebar:
 刪除後文字與附加圖片都會永久移除。若只是暫時不想顯示在前台，請改用 **隱藏評論**。
 :::
 
-要將已公開評論提交給 Google 商品評分，請見[設定商品通路](/settings/product-channels/#提供-google-商品評分-feed)。
+在要處理的評論點選 **刪除評論**，選填刪除原因並確認操作（系統會保留操作紀錄）。
+
+- 要將已公開評論提交給 Google 商品評分，請見[設定商品通路](/settings/product-channels/#提供-google-商品評分-feed)。

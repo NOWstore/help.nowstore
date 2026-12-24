@@ -7,8 +7,9 @@ sidebar:
 
 你可以使用 NOW Store 免費系統子網域，或連結自己購買的品牌網域（需具備該網域的 DNS 管理權限）。
 
-:::tip[用 AI 協助連結自訂網域]
-已[連結 NOW Store MCP](/ai/app-connections/) 且授權網域管理權限時，可將下方 `www.example.com` 換成你的網域直接貼給 AI（若同個 App 也連了 Cloudflare 等 DNS 服務，AI 可一併代設；否則會列出紀錄給你貼上）。
+## 使用 AI 協助連結自訂網域
+
+如果你已[在 AI App 中加入 NOW Store](/ai/app-connections/) 並授權網域管理權限，將下方 `www.example.com` 換成你的網域貼給 AI 即可（若同個 App 也連了 Cloudflare 等 DNS 服務，AI 可一併代設；否則會列出紀錄給你手動貼上）：
 
 ```text
 請幫我將 www.example.com 連結到目前的 NOW Store 商店。
@@ -19,7 +20,8 @@ sidebar:
 4. 完成 DNS 設定後，重新整理 NOW Store 的網域狀態，查看是否還有需要補上的憑證驗證紀錄。等網域與 HTTPS 憑證都已就緒，再實際開啟新網址，確認顯示正確的商店且沒有憑證警告。如果尚未完成或無法確認，請告訴我目前狀態及下一步，不要回報成功。
 5. 保留目前的主要網域，不要自行切換。等我確認新網址可以正常使用後，再由我決定是否設為主要網域。
 ```
-:::
+
+- 新增網域須由你親自在後台核准（見[審查與核准 AI 操作](/ai/approve-actions/)）；**不需要**把商店或 DNS 的密碼、API 金鑰或驗證碼貼給 AI。
 
 ## 新增自訂網域
 
@@ -38,8 +40,9 @@ sidebar:
 | **主機名稱** | Name / Host | 填畫面指定的主機名稱（例：若代管商會自動補上 `example.com`，填 `www` 即可） |
 | **箭頭右側的值** | Value / Target / Content | 完整複製貼上（**不要**使用範例值） |
 
-:::caution[DNS 設定 2 大防呆]
+:::caution[DNS 設定防呆]
 - `www.example.com` 與 `example.com` 是不同主機名稱，不能互相替代；若出現多筆 TXT 紀錄，請逐筆保留。
+- 若後台要求 **HTTP 驗證**，該項不是 DNS 紀錄，請依畫面指示完成（無法處理時請聯絡客服）。
 - **切勿**刪除與本次設定無關的 MX（收信）或信件驗證紀錄。
 :::
 
