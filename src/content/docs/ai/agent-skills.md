@@ -5,39 +5,35 @@ sidebar:
   order: 5
 ---
 
-如果你想為商店建立一套一致的品牌視覺規格（`DESIGN.md`），或讓 AI 工具協助製作自訂主題、檢查商店頁面排版與手機版體驗，可以直接使用 NOW Store 公開的 [`bboyfan/NOW-Store-agent-skills`](https://github.com/bboyfan/NOW-Store-agent-skills) 範本庫。
+如果你想為商店訂出一致的品牌視覺規格（`DESIGN.md`），或讓 AI 協助製作自訂主題與優化手機版排版，可以直接使用公開的 [`bboyfan/NOW-Store-agent-skills`](https://github.com/bboyfan/NOW-Store-agent-skills) 範本庫。
 
-這套公開資源主要服務需要客製網站外觀與品牌設計的商家、設計師及開發者；一般開店資料、商品上架與日常店務協作，請參閱[開始使用 AI 協作](/ai/overview/)。
+:::note[這套資源與一般開店協作的差別]
+本庫專供**客製網站外觀、設計規範與主題開發**使用。一般開店設定、上架商品與日常店務，請前往[開始使用 AI 協作](/ai/overview/)。
+:::
 
 ## 目前提供的內容
 
 | 名稱 | 用途 | 適合對象 |
 | --- | --- | --- |
-| `now-theme-create` | 根據品牌定位產生 `DESIGN.md` 設計規格、依 NOW Store 主題規範製作完整自訂主題並打包為 `.zip` | 想為品牌打造專屬商店主題（Theme）的商家或開發者 |
-| `now-ui-polish` | 檢查並修正商店前台或頁面的排版層級、繁體中文混排斷行、無障礙操作、手機觸控與動畫效能 | 已完成初版頁面或自訂主題，想再微調細節的商家 |
-| `design-templates/` | 提供空白標準範本（`TEMPLATE.md`）與 3 套不同風格的參考範本（`folio` 紙感目錄、`north` 模組硬體、`minimal` 留白畫報） | 想先定好視覺方向，再交給 AI 設計頁面或主題的人 |
+| `now-theme-create` | 依品牌定位產出 `DESIGN.md`、製作符合合約的自訂主題並打包為 `.zip` | 想打造專屬商店主題（Theme）的商家或開發者 |
+| `now-ui-polish` | 檢查與修正排版層級、繁中混排斷行、無障礙操作、手機觸控與動畫效能 | 已做好頁面或主題初版、想再打磨細節的人 |
+| `design-templates/` | 含空白範本（`TEMPLATE.md`）與 3 套風格參考（`folio` 紙感目錄、`north` 模組硬體、`minimal` 留白畫報） | 想先定好視覺方向再動手設計的人 |
 
-## 安裝或載入官方 Skills
+## 安裝或載入方式
 
-### 在 AI 開發工具中安裝（Claude Code、Codex、Cursor 等）
-
-如果你在本機使用支援 Skills 的 CLI 或編輯器，可在終端機執行以下指令一鍵安裝：
-
-```bash
-npx skills add bboyfan/NOW-Store-agent-skills
-```
-
-### 在一般 AI 對話 App 中使用（不需終端機）
-
-如果你平常使用的是網頁版或桌面版對話工具，不需執行安裝指令，只要將公開儲存庫網址或其中一份 `DESIGN.md` 範本貼進對話，再搭配下方的提示詞即可。
+- **AI 開發工具（Claude Code、Codex、Cursor 等）**：在終端機執行一鍵安裝：
+  ```bash
+  npx skills add bboyfan/NOW-Store-agent-skills
+  ```
+- **一般 AI 對話 App（不需終端機）**：直接將儲存庫網址或其中一份 `DESIGN.md` 範本貼進對話，搭配下方提示詞即可。
 
 ## 快速複製提示詞
 
-將下方提示詞中 `[ ]` 括號內的內容換成你的品牌與需求，再複製貼到 AI 工具的對話中使用。
+將 `[ ]` 括號內容換成你的品牌資訊後，直接複製貼進 AI 對話：
 
 ### 1. 產出品牌專屬的 `DESIGN.md` 設計規格
 
-適用時機：剛開始規劃品牌風格，想在動手排版或製作主題前，先把色彩、字體與版面規矩寫清楚。
+適用時機：動手排版或製作主題前，先把色彩、字體與版面規矩寫清楚。
 
 ```text
 請讀取 https://github.com/bboyfan/NOW-Store-agent-skills 裡的 `design-templates/TEMPLATE.md`，以及 `folio.DESIGN.md`、`north.DESIGN.md`、`minimal.DESIGN.md` 三份不同風格的範本。
@@ -53,7 +49,7 @@ npx skills add bboyfan/NOW-Store-agent-skills
 
 ### 2. 使用 `now-theme-create` 製作自訂商店主題（`.zip`）
 
-適用時機：已有確認後的 `DESIGN.md`，想建立可上傳至 NOW Store 後台 **Theme / 主題** 的自訂主題套件。
+適用時機：已有確認後的 `DESIGN.md`，想打包上傳至後台 **Theme / 主題**。
 
 ```text
 請依照 https://github.com/bboyfan/NOW-Store-agent-skills 中的 `skills/now-theme-create/SKILL.md` 與 `skills/now-theme-create/references/theme-contract.md`，並使用以下確認好的 `DESIGN.md` 製作一份自訂 NOW Store 主題：
@@ -69,7 +65,7 @@ npx skills add bboyfan/NOW-Store-agent-skills
 
 ### 3. 使用 `now-ui-polish` 檢查並優化商店外觀
 
-適用時機：頁面草稿或自訂主題已經做好，想系統性檢查電腦與手機畫面的閱讀性、對比、無障礙與互動流暢度。
+適用時機：頁面草稿或主題初版已完成，想系統性檢查閱讀性、對比與手機體驗。
 
 ```text
 請依照 https://github.com/bboyfan/NOW-Store-agent-skills 中的 `skills/now-ui-polish/SKILL.md`，檢查並優化目前的[商店主題專案／頁面草稿]。
@@ -85,8 +81,8 @@ npx skills add bboyfan/NOW-Store-agent-skills
 
 ## 使用前的注意事項
 
-- **方案與審核限制：** 在商店後台 **Theme / 主題** 上傳自訂 `.zip` 主題需要 **Growth** 以上方案（如 Grow、PRO、Partner）。主題上傳送審後，必須等待平台審核與建置完成，才能在商店中安裝並啟用；Basic 方案仍可正常使用官方主題。
-- **頁面內容與主題的分工：** 若只需要調整首頁區塊、商品清單或活動頁版面，使用[頁面編輯器](/website/page-builder/)或透過 MCP 協助建立頁面草稿即可，不一定要從頭製作整套主題。
-- **實際檢查結果：** AI 建立頁面草稿或產生主題壓縮檔後，仍應親自開啟電腦版與手機版預覽，確認商品名稱、價格、規格與結帳入口都符合預期再正式公開。
+- **方案與審核限制**：上傳自訂 `.zip` 主題須為 **Growth 以上方案**（Grow、PRO、Partner），送審並建置通過後才能安裝啟用；Basic 方案可正常使用官方主題。
+- **不一定要重做整套主題**：如果只是改首頁區塊、商品清單或活動頁，用[頁面編輯器](/website/page-builder/)或 MCP 協助建頁面草稿會更快。
+- **上線前親自預覽**：無論 AI 產出頁面草稿或主題壓縮檔，發布前都請親自檢查電腦與手機版的名稱、價格、規格與結帳入口。
 
-相關操作：[選擇與管理主題](/website/themes/)、[自訂商店主題](/website/customize-theme/)、[使用 AI 快速設定商店](/ai/setup-store/)。
+延伸閱讀：[選擇與管理主題](/website/themes/)、[自訂商店主題](/website/customize-theme/)、[使用 AI 快速設定商店](/ai/setup-store/)。
