@@ -14,6 +14,7 @@ NOW Store 讓你建立品牌網站、管理商品與訂單，也能透過 **MCP*
 | 我目前的情境 | 建議先看這篇 |
 | --- | --- |
 | **剛開新店，想最快上線** | [建立商店與登入帳號](/getting-started/register-login/) → [使用 AI 快速設定商店](/ai/setup-store/) |
+| **想讓 AI 幫忙管理商店** | [複製 MCP 網址、連結 AI App](/ai/overview/) |
 | **想按部就班手動完成開店** | [開始設定商店](/getting-started/store-setup/)（9 階段完成清單） |
 | **要上架商品、設定多規格與庫存** | [新增與管理商品](/products/add-products/)、[管理商品價格、庫存與預購](/products/inventory-and-pricing/) |
 | **要開通刷卡、超商取貨與電子發票** | [設定金流與物流服務串接](/settings/provider-connections/)、[設定配送方式與運費](/settings/shipping/) |
@@ -30,14 +31,10 @@ NOW Store 讓你建立品牌網站、管理商品與訂單，也能透過 **MCP*
 
 ## AI 協作
 
-- [開始使用 AI 協作](/ai/overview/)：複製 MCP 網址，連結 ChatGPT、Claude 或 Codex，並測試商店連線。
-- [在 AI App 中加入 NOW Store](/ai/app-connections/)：在 Claude、Codex、ChatGPT 或 CLI 設定連線。
-- [連結 AI 與管理授權](/ai/connect-ai/)：選擇只讀／協助管理／跟我的角色一樣，並管理連線。
-- [使用 AI 快速設定商店](/ai/setup-store/)：從品牌資料、商品草稿到首頁設計的現成提示詞。
-- [使用 AI 協助日常店務](/ai/daily-operations/)：營運報表、商品、訂單與行銷對話範例。
-- [管理 Store Memory](/ai/store-memory/)：保存品牌語氣與營運偏好，供已授權的 AI 共用。
-- [審查與核准 AI 操作](/ai/approve-actions/)：核對高影響請求、拒絕異常操作並追蹤結果。
-- [使用官方 Agent Skills 與設計範本](/ai/agent-skills/)：套用 `DESIGN.md` 規範、製作自訂主題與優化介面。
+- **第一次連線**：[複製 MCP 網址並測試](/ai/overview/) · [各 App 設定與連線排錯](/ai/app-connections/)
+- **開店與營運**：[準備商品與首頁](/ai/setup-store/) · [查報表、訂單與商品](/ai/daily-operations/)
+- **品牌與設計**：[讓 AI 記住品牌偏好](/ai/store-memory/) · [用 Agent Skills 設計主題](/ai/agent-skills/)
+- **權限與安全**：[選擇權限或撤銷連線](/ai/connect-ai/) · [核准或拒絕操作](/ai/approve-actions/)
 
 ## 商店設定
 
