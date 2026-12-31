@@ -30,7 +30,7 @@ NOW Store 讓你建立品牌網站、管理商品與訂單，也能透過 **MCP*
 
 ## AI 協作
 
-- [開始使用 AI 協作](/ai/overview/)：了解 NOW Store MCP 能做什麼，以及可控權限邊界。
+- [開始使用 AI 協作](/ai/overview/)：複製 MCP 網址，連結 ChatGPT、Claude 或 Codex，並測試商店連線。
 - [在 AI App 中加入 NOW Store](/ai/app-connections/)：在 Claude、Codex、ChatGPT 或 CLI 設定連線。
 - [連結 AI 與管理授權](/ai/connect-ai/)：選擇只讀／協助管理／跟我的角色一樣，並管理連線。
 - [使用 AI 快速設定商店](/ai/setup-store/)：從品牌資料、商品草稿到首頁設計的現成提示詞。
